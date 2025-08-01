@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mendekat Kepada Tuhan</title>
+  <link rel="stylesheet" href="l.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">✨ Dekat dengan Tuhan</div>
+      <ul class="menu">
+        <li><a href="#home">Beranda</a></li>
+        <li><a href="#devosi">Devosional</a></li>
+        <li><a href="#video">Video Rohani</a></li>
+        <li><a href="#ayat">Ayat Alkitab</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1 id="randomVerse"></h1>
+    <p id="randomVerseRef"></p>
+    <a href="#video" class="btn">Lihat Video Rohani</a>
+  </section>
+
+  <section id="devosi" class="content">
+    <h2>Renungan Harian</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Renungan Pagi</h3>
+        <p>Mulailah hari dengan doa dan firman Tuhan.</p>
+      </div>
+      <div class="card">
+        <h3>Renungan Malam</h3>
+        <p>Tutup harimu dengan syukur dan pengharapan baru.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="video" class="content">
+    <h2>Video Rohani Pilihan</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>🎥 Lagu Penyembahan</h3>
+        <a href="https://youtu.be/CNOsLHwDnC8?si=Y3uW11MiG6POkM1j" target="_blank" class="btn">Tonton</a>
+      </div>
+      <div class="card">
+        <h3>🎥 Renungan Harian</h3>
+        <a href="https://youtu.be/yWFIRMfQ-4g?si=rBAjFAnXk6jrvr9o" target="_blank" class="btn">Tonton</a>
+      </div>
+      <div class="card">
+        <h3>🎥 Kesaksian Iman</h3>
+        <a href="https://youtu.be/8dCVwE5TLMc?si=q70JfSZN3tKa51g4" target="_blank" class="btn">Tonton</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="ayat" class="content">
+    <h2>Ayat Alkitab Online</h2>
+    <p>Baca Alkitab online di situs resmi:</p>
+    <a href="https://alkitab.me/" target="_blank" class="btn">📖 Baca Alkitab (LAI)</a>
+    <a href="https://www.biblegateway.com/" target="_blank" class="btn">🌍 Bible Gateway</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Dekat dengan Tuhan | Dibuat dengan ❤️ dan iman.</p>
+  </footer>
+
+  <script>
+    const verses = [
+      {
+        text: "TUHAN adalah gembalaku, takkan kekurangan aku.",
+        ref: "Mazmur 23:1"
+      },
+      {
+        text: "Segala perkara dapat kutanggung di dalam Dia yang memberi kekuatan kepadaku.",
+        ref: "Filipi 4:13"
+      },
+      {
+        text: "Janganlah takut, sebab Aku menyertai engkau; janganlah bimbang, sebab Aku ini Allahmu.",
+        ref: "Yesaya 41:10"
+      },
+      {
+        text: "Sebab Aku ini mengetahui rancangan-rancangan yang ada pada-Ku mengenai kamu.",
+        ref: "Yeremia 29:11"
+      }
+    ];
+
+    function showRandomVerse() {
+      const randomIndex = Math.floor(Math.random() * verses.length);
+      document.getElementById("randomVerse").textContent = `"${verses[randomIndex].text}"`;
+      document.getElementById("randomVerseRef").textContent = verses[randomIndex].ref;
+    }
+
+    showRandomVerse();
+  </script>
+</body>
+</html>
